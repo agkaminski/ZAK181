@@ -12,5 +12,10 @@ Generates binary font, ready to be programmed into an EPROM.
 
 ## font_rom.bin
 
-Ready to be programmed binary font
+Both fonts in a binary form, 4 KB. This is the output of `gen.c`.
 
+## rom.bin
+
+Image ready to be programmed into the 8 KB font EPROM (27C64), contains
+`font_rom.bin` repeated twice. The same image is used by the
+[ZAK180](https://github.com/agkaminski/ZAK180).
