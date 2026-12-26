@@ -24,7 +24,7 @@ Pin 17 = ROMDIS       XOR = 1   AC1 = 1
  16  ---- ---- ---- ---- ---- ---- ---- ----
  17  ---- ---- ---- --x- ---- ---x ---- --x-
  18  ---- ---- --x- --x- ---- --x- ---- ----
- 19  xxxx xxxx xxxx xxxx xxxx xxxx xxxx xxxx
+ 19  ---- ---- --x- --x- ---- ---- ---- --x-
  20  xxxx xxxx xxxx xxxx xxxx xxxx xxxx xxxx
  21  xxxx xxxx xxxx xxxx xxxx xxxx xxxx xxxx
  22  xxxx xxxx xxxx xxxx xxxx xxxx xxxx xxxx
