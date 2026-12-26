@@ -3508,6 +3508,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "~{CF} is generated in\na diffent way to meet\nCF card timings\n(sound and cf sheets)"
+		(exclude_from_sim no)
+		(at 197.866 89.408 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "3f11ac6c-ef01-4dc5-b9d3-6ee5fdcc3cbe")
+	)
 	(text "Z180 internal I/O\n(0x00:0x3F)"
 		(exclude_from_sim no)
 		(at 202.438 63.5 0)
@@ -3689,6 +3699,10 @@
 	(no_connect
 		(at 96.52 105.41)
 		(uuid "bf936ad9-e514-4f79-bd2f-76b19f4764ae")
+	)
+	(no_connect
+		(at 191.77 80.01)
+		(uuid "c2776487-16ef-4b74-88a5-51e65b91cf8d")
 	)
 	(no_connect
 		(at 137.16 120.65)
@@ -4323,16 +4337,6 @@
 			(type default)
 		)
 		(uuid "2934a6bf-da6a-410c-9fd0-dfceb39df8e8")
-	)
-	(wire
-		(pts
-			(xy 191.77 80.01) (xy 196.85 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "29ca5182-a9d9-4764-920e-a5f480d5ce3c")
 	)
 	(wire
 		(pts
@@ -6296,17 +6300,6 @@
 			(justify right)
 		)
 		(uuid "0b6def73-6a9f-414c-87a6-09f7de17ba12")
-	)
-	(hierarchical_label "~{CF}"
-		(shape output)
-		(at 196.85 80.01 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "13b9ba13-f7b9-4355-8240-0be24ef15a94")
 	)
 	(hierarchical_label "~{ROM}"
 		(shape output)

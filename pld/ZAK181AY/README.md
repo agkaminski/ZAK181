@@ -1,9 +1,13 @@
 # ZAK181AY
 
 ZAK181 SBC AY-3-8912 bus decoder PLD (GAL16V8). This chip decodes the memory bus
-and generated signals for bizzare AY-3-8912 system bus. Also handles clock generation
+and generated signals for bizzare AY-3-8912 system bus.
+
+Also performs two auxiliary duties:
+- handles the clock generation
 (VGA clock 25.175 MHz / 16 = 1.573 MHz) that is suitable for the synthesizer operation
-and provides a single inverter for external use.
+and provides a single inverter for external use,
+- decodes the address bus for the CF card select.
 
 Chip is designed in GALasm that can be compiled to JEDEC via [Galette](https://github.com/simon-frankau/galette) -
 source is in `zak181ay.pld` file. Ready to program JEDEC file is provided in `zak181ay.jed` file.
@@ -88,5 +92,13 @@ Expected output (all test vectors verified ok):
 0031: C  X  X  X  X  X  X  X  X  G  0  X  H  X  X  X  H  L  H  V  
 0032: C  X  X  X  X  X  X  X  X  G  0  X  H  X  X  X  H  H  L  V  
 0033: C  X  X  X  X  X  X  X  X  G  0  X  H  X  X  X  H  H  H  V  
+0034: 0  X  X  X  X  0  0  0  X  G  0  X  X  H  X  X  X  X  X  V
+0035: 0  X  X  X  X  1  0  0  X  G  0  X  X  H  X  X  X  X  X  V
+0036: 0  X  X  X  X  0  1  0  X  G  0  X  X  H  X  X  X  X  X  V
+0037: 0  X  X  X  X  1  1  0  X  G  0  X  X  H  X  X  X  X  X  V
+0038: 0  X  X  X  X  0  0  1  X  G  0  X  X  H  X  X  X  X  X  V
+0039: 0  X  X  X  X  1  0  1  X  G  0  X  X  H  X  X  X  X  X  V
+0040: 0  X  X  X  X  0  1  1  X  G  0  X  X  H  X  X  X  X  X  V
+0041: 0  X  X  X  X  1  1  1  X  G  0  X  X  L  X  X  X  X  X  V
 Logic test successful.
 ```

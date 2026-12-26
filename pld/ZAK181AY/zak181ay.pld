@@ -1,8 +1,8 @@
 GAL16V8
 ZAK181AY
 
-CLK  A0   /CS  /RD  /WR  NC   NC   NC   A    GND
-/OE  /Y   COUT NC   BDIR BC1  C2   C1   C0   VCC
+CLK  A0   /CS  /RD  /WR  A5   A6   A7   A    GND
+/OE  /Y   COUT /CF  BDIR BC1  C2   C1   C0   VCC
 
 C0.R   = /C0
 C1.R   = /C1 * C0 +             C1 * /C0
@@ -13,6 +13,8 @@ BDIR   = WR * CS
 BC1    = CS * /A0 * WR + CS * /A0 * RD
 
 Y      = A
+
+CF     = A5 * A6 * A7
 
 DESCRIPTION
 

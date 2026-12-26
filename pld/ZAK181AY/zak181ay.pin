@@ -7,15 +7,15 @@
    3   | /CS      | Input
    4   | /RD      | Input
    5   | /WR      | Input
-   6   | NC       | Input
-   7   | NC       | Input
-   8   | NC       | Input
+   6   | A5       | Input
+   7   | A6       | Input
+   8   | A7       | Input
    9   | A        | Input
   10   | GND      | GND
   11   | /OE      | /OE
   12   | /Y       | Output
   13   | COUT     | Output
-  14   | NC       | NC
+  14   | /CF      | Output
   15   | BDIR     | Output
   16   | BC1      | Output
   17   | C2       | Output

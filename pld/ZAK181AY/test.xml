@@ -3,7 +3,7 @@
 	<database type="LOGIC">
 		<custom name="Logic Ic">
 			<ic name="ZAK181AY" type="5" voltage="5V" pins="20">
-			<!-- CLK A0 /CS /RD /WR NC NC NC A GND /OE /A COUT NC BDIR BC1 C2 C1 C0 VCC -->
+			<!-- CLK A0 /CS /RD /WR A5 A6 A7 A GND /OE /A COUT /CF BDIR BC1 C2 C1 C0 VCC -->
 
 			<!-- Inverter -->
 			<vector id="00"> 0 X X X X X X X 0 G 0 H X X X X X X X V </vector>
@@ -44,6 +44,16 @@
 			<vector id="31"> C X X X X X X X X G 0 X H X X X H L H V </vector>
 			<vector id="32"> C X X X X X X X X G 0 X H X X X H H L V </vector>
 			<vector id="33"> C X X X X X X X X G 0 X H X X X H H H V </vector>
+
+			<!-- CF card decoder -->
+			<vector id="34"> 0 X X X X 0 0 0 X G 0 X X H X X X X X V </vector>
+			<vector id="35"> 0 X X X X 1 0 0 X G 0 X X H X X X X X V </vector>
+			<vector id="36"> 0 X X X X 0 1 0 X G 0 X X H X X X X X V </vector>
+			<vector id="37"> 0 X X X X 1 1 0 X G 0 X X H X X X X X V </vector>
+			<vector id="38"> 0 X X X X 0 0 1 X G 0 X X H X X X X X V </vector>
+			<vector id="39"> 0 X X X X 1 0 1 X G 0 X X H X X X X X V </vector>
+			<vector id="40"> 0 X X X X 0 1 1 X G 0 X X H X X X X X V </vector>
+			<vector id="41"> 0 X X X X 1 1 1 X G 0 X X L X X X X X V </vector>
 			</ic>
 		</custom>
 	</database>
