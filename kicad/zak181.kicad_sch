@@ -744,6 +744,12 @@
 		(uuid "4cfff688-ddb4-406d-8d78-f0bd3c9b2c09")
 	)
 	(junction
+		(at 81.28 92.71)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "678f3fa8-2799-4044-8774-d9cd8b152ddf")
+	)
+	(junction
 		(at 85.09 90.17)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1000,6 +1006,16 @@
 			(type default)
 		)
 		(uuid "15b74290-4033-4bf9-9d24-3f2f5026255b")
+	)
+	(wire
+		(pts
+			(xy 50.8 121.92) (xy 41.91 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18631504-b0e7-4270-9aa9-be7f0be3a818")
 	)
 	(wire
 		(pts
@@ -1941,6 +1957,16 @@
 		)
 		(uuid "9e673dae-2739-4262-a82b-6a1488a8666f")
 	)
+	(wire
+		(pts
+			(xy 41.91 121.92) (xy 41.91 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0a1dec1-b624-4dc2-b84b-a53f7c359a7a")
+	)
 	(bus
 		(pts
 			(xy 207.01 134.62) (xy 242.57 134.62)
@@ -2540,6 +2566,16 @@
 			(type default)
 		)
 		(uuid "e073f0db-88f2-46b9-baae-01e499b4b4df")
+	)
+	(wire
+		(pts
+			(xy 41.91 92.71) (xy 81.28 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e12b203a-fb87-4951-bf2a-f78809cb6956")
 	)
 	(wire
 		(pts
@@ -4212,7 +4248,7 @@
 	)
 	(sheet
 		(at 50.8 110.49)
-		(size 16.51 11.43)
+		(size 16.51 13.97)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -4238,7 +4274,7 @@
 			)
 		)
 		(property "Sheetfile" "keyboard.kicad_sch"
-			(at 50.8 122.5046 0)
+			(at 50.8 125.0446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4271,6 +4307,16 @@
 		(pin "A[3..0]" input
 			(at 50.8 113.03 180)
 			(uuid "39470550-425b-408b-af83-6cff1c837e8e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{RD}" input
+			(at 50.8 121.92 180)
+			(uuid "737a7e03-c312-468e-82b5-8193a642a05e")
 			(effects
 				(font
 					(size 1.27 1.27)
