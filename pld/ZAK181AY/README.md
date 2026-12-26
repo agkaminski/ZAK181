@@ -26,11 +26,11 @@ CLK |  1           20 | VCC
     |                 |
 /WR |  5           16 | BC1
     |                 |
- NC |  6           15 | BDIR
+ A5 |  6           15 | BDIR
     |                 |
- NC |  7           14 | NC
+ A6 |  7           14 | /CF
     |                 |
- NC |  8           13 | COUT
+ A7 |  8           13 | COUT
     |                 |
   A |  9           12 | /Y
     |                 |
