@@ -2142,6 +2142,12 @@
 		(uuid "8ad0240d-8336-43c7-b0c8-6c8abbc3a1e8")
 	)
 	(junction
+		(at 165.1 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a63aa98e-7c9f-4286-bdb7-1ea6d11cb98b")
+	)
+	(junction
 		(at 105.41 124.46)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2798,6 +2804,16 @@
 	)
 	(wire
 		(pts
+			(xy 165.1 129.54) (xy 165.1 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad1969b6-852f-4ae9-bccd-a55eb3ea7d8f")
+	)
+	(wire
+		(pts
 			(xy 105.41 124.46) (xy 120.65 124.46)
 		)
 		(stroke
@@ -2958,6 +2974,16 @@
 	)
 	(wire
 		(pts
+			(xy 165.1 143.51) (xy 165.1 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d69c2eaa-5798-445b-9b63-113c7e6d3cf0")
+	)
+	(wire
+		(pts
 			(xy 161.29 71.12) (xy 166.37 71.12)
 		)
 		(stroke
@@ -3018,6 +3044,16 @@
 	)
 	(wire
 		(pts
+			(xy 165.1 129.54) (xy 161.29 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eca72eef-7bd7-4d91-8857-d6ac93408934")
+	)
+	(wire
+		(pts
 			(xy 120.65 83.82) (xy 118.11 83.82)
 		)
 		(stroke
@@ -3038,7 +3074,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 129.54) (xy 161.29 129.54)
+			(xy 167.64 129.54) (xy 165.1 129.54)
 		)
 		(stroke
 			(width 0)
@@ -3447,6 +3483,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 165.1 147.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1195e88d-4df4-4b5a-bb3f-8baf6ea98fa8")
+		(property "Reference" "#PWR0186"
+			(at 165.1 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 165.1 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 165.1 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 165.1 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 165.1 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2b257310-7e0d-4f7f-a5a9-75a6f82e4cd6")
+		)
+		(instances
+			(project "zak181"
+				(path "/ca48b56d-33a4-442b-b1b9-aaf2c2c8d68d/ff100799-dc4e-4ffb-ba53-ee76ebdbac69"
+					(reference "#PWR0186")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:VCC")
 		(at 166.37 91.44 0)
 		(unit 1)
@@ -3822,6 +3936,88 @@
 			(project "zak181"
 				(path "/ca48b56d-33a4-442b-b1b9-aaf2c2c8d68d/ff100799-dc4e-4ffb-ba53-ee76ebdbac69"
 					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 165.1 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2b1b3d2b-376a-4950-8e68-bb29c1b6ef44")
+		(property "Reference" "R21"
+			(at 167.64 138.4299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10K"
+			(at 167.64 140.9699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 163.322 139.7 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 165.1 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 165.1 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8c6f9672-2793-442d-8d42-d870bc6d55d0")
+		)
+		(pin "1"
+			(uuid "e0ee1ccc-7989-4c25-b936-c48a64845ea5")
+		)
+		(instances
+			(project "zak181"
+				(path "/ca48b56d-33a4-442b-b1b9-aaf2c2c8d68d/ff100799-dc4e-4ffb-ba53-ee76ebdbac69"
+					(reference "R21")
 					(unit 1)
 				)
 			)
