@@ -611,14 +611,86 @@
           "label": "DNP",
           "name": "${DNP}",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Allied Price/Stock",
+          "name": "Allied Price/Stock",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Allied_Number",
+          "name": "Allied_Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Description_1",
+          "name": "Description_1",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Height",
+          "name": "Height",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer_Name",
+          "name": "Manufacturer_Name",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer_Part_Number",
+          "name": "Manufacturer_Part_Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mouser Part Number",
+          "name": "Mouser Part Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mouser Price/Stock",
+          "name": "Mouser Price/Stock",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "RS Part Number",
+          "name": "RS Part Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "RS Price/Stock",
+          "name": "RS Price/Stock",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Opis",
+          "name": "Description",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": false,
-      "name": "Grouped By Value",
+      "name": "",
       "sort_asc": true,
-      "sort_field": "Oznaczenie"
+      "sort_field": "Reference"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
@@ -669,7 +741,7 @@
         "uuid": "ca48b56d-33a4-442b-b1b9-aaf2c2c8d68d"
       }
     ],
-    "used_designators": "#PWR3,#PWR14,#PWR20,#PWR25,#PWR57,#PWR59,#PWR84,#PWR186-187,#PWR194,#PWR204,C17,C31,R21,R36-37,R40,U1",
+    "used_designators": "#PWR3,#PWR14,#PWR20,#PWR25,#PWR57,#PWR59,#PWR84,#PWR176,#PWR186-187,#PWR192,#PWR194,#PWR204,C17,C31,J6,R19,R21,R36-37,R40,U1",
     "variants": []
   },
   "sheets": [
