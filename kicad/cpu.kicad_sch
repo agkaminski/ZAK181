@@ -3687,10 +3687,6 @@
 		(uuid "ae9a8d83-0f2f-44b4-a676-bff5c01b2bf5")
 	)
 	(no_connect
-		(at 96.52 137.16)
-		(uuid "b39bb6ea-b5a9-45b5-a4de-e63868718dd2")
-	)
-	(no_connect
 		(at 96.52 105.41)
 		(uuid "bf936ad9-e514-4f79-bd2f-76b19f4764ae")
 	)
@@ -4650,6 +4646,16 @@
 	)
 	(wire
 		(pts
+			(xy 92.71 137.16) (xy 96.52 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54ae2486-e488-44e4-9a71-7060ac3098ca")
+	)
+	(wire
+		(pts
 			(xy 137.16 87.63) (xy 148.59 87.63)
 		)
 		(stroke
@@ -5327,6 +5333,16 @@
 			(type default)
 		)
 		(uuid "ac2020fe-0f15-4c2a-ae5e-76e7ddf7ca22")
+	)
+	(wire
+		(pts
+			(xy 92.71 148.59) (xy 92.71 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "acb8ec84-f53a-4e4c-b80a-50332101141c")
 	)
 	(wire
 		(pts
@@ -7865,6 +7881,84 @@
 			(project "zak181"
 				(path "/ca48b56d-33a4-442b-b1b9-aaf2c2c8d68d/f772451e-6b0a-44d2-8d0b-110d70bebcb8"
 					(reference "C41")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 92.71 148.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5d41e2a4-a43e-42a0-bd98-ab916dd396f9")
+		(property "Reference" "#PWR03"
+			(at 92.71 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 92.71 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 92.71 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 92.71 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 92.71 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f2d33aa1-f8a5-4f04-965c-ec96c6a875c0")
+		)
+		(instances
+			(project "zak181"
+				(path "/ca48b56d-33a4-442b-b1b9-aaf2c2c8d68d/f772451e-6b0a-44d2-8d0b-110d70bebcb8"
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
