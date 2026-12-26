@@ -165,6 +165,16 @@ The bootloader, drivers, kernel and user programs are in the
 [ZAKOS](https://github.com/agkaminski/ZAKOS) repository. On the ZAK181 the system
 will boot from a Compact Flash card.
 
+## Simulator
+
+The computer can be simulated on a PC with
+[ZAKSIM](https://github.com/agkaminski/ZAKSIM), which also has a built-in
+debugger. Use the `--machine zak181` option to select the ZAK181:
+
+```
+zaksim --machine zak181 --cf card.img eprom.bin
+```
+
 ## Repository structure
 
 ### 3dprint
